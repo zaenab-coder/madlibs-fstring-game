@@ -1,0 +1,6 @@
+color = input("Type a random color: ").lower()
+plural_noun = input("Provide a plural noun: ").lower()
+celeb_name = input("Write the name of a celebrity: ")
+print(f"Roses are {color}")
+print(f"{plural_noun} are blue")
+print(f"I love {celeb_name}")
